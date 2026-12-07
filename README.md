@@ -7,9 +7,6 @@ I build AI-powered applications and intelligent systems that solve real-world pr
 
 Currently working as a **Graduate Engineer Trainee at HCLTech**, building scalable software solutions and AI-powered tools.
 
-\
-
-
 ---
 
 ## 👩‍💻 About Me
@@ -26,43 +23,10 @@ Currently working as a **Graduate Engineer Trainee at HCLTech**, building scalab
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-
-
-\
-
-
 **AI, Machine Learning & Generative AI**
-
-
-
-
-
-
-
-\
-
-
 **Backend Development & Frameworks**
-
-
-\
-
-
 **Cloud, DevOps & Tools**
-
-
-
-
-\
-
-
 **Databases & Other Tools**
-
-
-
-\
-
-
 ---
 
 ## 🏅 Certifications
