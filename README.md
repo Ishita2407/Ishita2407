@@ -21,16 +21,17 @@ Currently working as a **Graduate Engineer Trainee at HCLTech**, building scalab
 ---
 
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ishita2407&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishita2407&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=ishita2407&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ishita2407&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ishita2407&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=ishita2407&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
 </p>
+
 
 ---
 
