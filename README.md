@@ -20,11 +20,17 @@ Currently working as a **Graduate Engineer Trainee at HCLTech**, building scalab
 - 🌱 Always exploring new technologies and turning ideas into practical solutions.
 ---
 
-## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ishita2407&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ishita2407\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ishita2407&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ishita2407\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+<h2 align="center">📊 GitHub Statistics</h2>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ishita2407&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ishita2407\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ishita2407&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishita2407&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ishita2407&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+</p>
 
 ---
 
@@ -39,7 +45,3 @@ Whether it's discussing Generative AI, collaborating on projects, or exploring n
 💻 **GitHub:** [@ishita2407](https://github.com/ishita2407)
 
 ---
-
-\<p align="center">   \<i>"Building intelligent solutions, one project at a time."\</i> 🚀 \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=ishita2407&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=ishita2407\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/> \</p>
