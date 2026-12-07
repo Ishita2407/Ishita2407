@@ -18,22 +18,6 @@ Currently working as a **Graduate Engineer Trainee at HCLTech**, building scalab
 - 🎓 **Education:** B.Tech in Information Technology, Guru Gobind Singh Indraprastha University.
 - 🏆 **Certifications:** AWS Certified AI Practitioner and Claude Certified Architect – Professional.
 - 🌱 Always exploring new technologies and turning ideas into practical solutions.
-
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-**AI, Machine Learning & Generative AI**
-**Backend Development & Frameworks**
-**Cloud, DevOps & Tools**
-**Databases & Other Tools**
----
-
-## 🏅 Certifications
-
-- **AWS Certified AI Practitioner (AIF-C01)**
-- **Claude Certified Architect – Professional (CCAR-P)**
-
 ---
 
 ## 📊 GitHub Statistics
